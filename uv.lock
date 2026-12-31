@@ -270,7 +270,7 @@ wheels = [
 
 [[package]]
 name = "edge-tts"
-version = "7.3.1"
+version = "7.4.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -278,9 +278,9 @@ dependencies = [
     { name = "tabulate" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a3/ce/14e713ba774063e00444a091eb790539fe0d848a9d8df35fd81a7639a28e/edge_tts-7.3.1.tar.gz", hash = "sha256:ee1fabf911b9ea83b38ae93aee5619ee41eaf0b109fef6e65d797dc4ebf1f20f", size = 35843, upload-time = "2026-10-13T18:22:53.226Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/19/39/3f9ba7e7adad0bf8020c1ca3c88b84cf543323e77cb5c578109bf5c04e40/edge_tts-7.4.3.tar.gz", hash = "sha256:38244dc8ef0acc5afdbe8486dd03b22024bfb63902dc56dfeb2af976109815fb", size = 63032, upload-time = "2026-12-26T08:36:27.592Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/86/3b97d755992777d5a9ca0e45a8ec96cc9858b2d6dd8f65f3f688d60e8709/edge_tts-7.3.1-py3-none-any.whl", hash = "sha256:2a3c79d6235a7a736d681233823ce5492e829b43eb47beae49aa181237a8f9a4", size = 38908, upload-time = "2026-10-13T18:22:51.772Z" },
+    { url = "https://files.pythonhosted.org/packages/74/a5/e4e7f98fd81c969caaaddd5630fd527536f70801ab7d7d03dacd833f14df/edge_tts-7.4.3-py3-none-any.whl", hash = "sha256:b31a32a3b88234c4dd0330309d268300c48e8fe84333a4b4aa976e7402783e3f", size = 54031, upload-time = "2026-12-26T08:36:26.202Z" },
 ]
 
 [[package]]
